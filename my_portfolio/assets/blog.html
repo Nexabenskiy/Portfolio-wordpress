@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Blog Page</title>
+		<script type="module" crossorigin="" src="./js/app.min.js?v=1763201047320"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/app.min.css?v=1763201047320">
+		<link rel="stylesheet" crossorigin="" href="./css/blog.min.css?v=1763201047320">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<div class="header__body">
+						<div class="header__logo">
+							<picture>
+								<source media="(max-width: 600px)" srcset="./assets/img/logo-600.webp" type="image/webp">
+								<source media="(max-width: 1200px)" srcset="./assets/img/logo-1200.webp" type="image/webp">
+								<img alt="" src="./assets/img/logo.webp">
+							</picture>
+							<span>reelance</span>
+						</div>
+						<div class="header__menu menu">
+							<!-- <button type="button" data-fls-menu class="menu__icon icon-menu"><span></span></button> -->
+							<nav class="menu__body">
+								<ul class="menu__list">
+									<li class="menu__item">
+										<a href="#" class="menu__link menu__link--active">Home</a>
+									</li>
+									<li class="menu__item">
+										<a href="#work" class="menu__link">Work</a>
+									</li>
+									<li class="menu__item">
+										<a href="#contacts" class="menu__link">Contacts</a>
+									</li>
+								</ul>
+							</nav>
+						</div>
+						<!--
+<fetch url="@components/layout/menu/menu.js?v=1763201047320on">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+						<div class="header__socials">
+							<a href="" class="header__socials-link --icon-circles"></a>
+							<a href="" class="header__socials-link --icon-be"></a>
+							<a href="" class="header__socials-link --icon-twitter"></a>
+						</div>
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+					</div>
+				</div>
+			</header>
+			<!-- data-fls-header-scroll data-fls-header-scroll-show -->
+			<main class="page page--blog">
+				<section id="contacts" class="page__blog blog">
+					<div class="blog__container">
+						<div class="blog__top">
+							<div class="blog__title">
+								<h2 data-aos="fade-right" class="block-title">Blog</h2>
+								<span data-aos="fade-left" data-aos-duration="1500" class="block-title">.</span>
+							</div>
+							<div data-aos="fade-up">
+								<p class="block-text">
+									It's still empty here
+									<span>&#128528;</span>
+								</p>
+							</div>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container"></div>
+			</footer>
+		</div>
+	</body>
+</html>
